@@ -84,7 +84,7 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
-   lista_aux = create_list();
+   List* lista_aux = create_list();
    
    void* elem = first(P1);
    do{
