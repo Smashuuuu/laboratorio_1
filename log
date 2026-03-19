@@ -1412,3 +1412,15 @@ exercises.c:64:12: error: assignment to ‘int’ from ‘void *’ makes intege
    64 |       suma += next(L);
       |            ^~
 bc5b228
+Thu Mar 19 11:03:21 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:64:12: error: invalid operands to binary + (have ‘int *’ and ‘void *’)
+   64 |       suma += next(L);
+      |            ^~ ~~~~~~~
+      |               |
+      |               void *
+0ccd607
