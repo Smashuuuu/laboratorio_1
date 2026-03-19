@@ -43,6 +43,11 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
+
+   /*for(int i = 1; i < 11;i++){
+      List* L = malloc(sizeof(List));
+      
+   }*/
    return L;
 }
 
@@ -79,6 +84,13 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
+   lista_aux = create_list();
+   
+   void* elem = first(P1);
+   do{
+      pushFront(lista_aux, elem);
+   } while (next(P1) != NULL);
+   
 }
 
 /*
