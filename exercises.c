@@ -93,7 +93,6 @@ void copia_pila(Stack* P1, Stack* P2) {
 
    elem = first(lista_aux);
    do{
-      pushFront(P1, elem);
       pushFront(P2, elem);
    } while ((elem = next(lista_aux)) != NULL);
 }
