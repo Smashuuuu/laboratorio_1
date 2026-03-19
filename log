@@ -1349,3 +1349,17 @@ Thu Mar 19 10:52:41 PM UTC 2026:
  tests:  2|3
 total_score: 30/70
 5aa588a
+Thu Mar 19 10:56:12 PM UTC 2026: 
+ exercises.c | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:49:7: error: dereferencing ‘void *’ pointer [-Werror]
+   49 |       *elemento = i;
+      |       ^~~~~~~~~
+exercises.c:49:17: error: invalid use of void expression
+   49 |       *elemento = i;
+      |                 ^
+cc1: all warnings being treated as errors
+058a961
