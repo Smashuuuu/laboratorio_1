@@ -87,13 +87,13 @@ void copia_pila(Stack* P1, Stack* P2) {
    List* stack_aux = create_stack();
    
    void* elem;
-   while (top(P1)) != NULL){
+   while (top(P1) != NULL){
       elem = top(P1);
       push(stack_aux, elem);
       pop(P1);
    }
 
-   while (top(stack_aux)) != NULL){
+   while (top(stack_aux) != NULL){
       elem = top(stack_aux);
       push(P1, elem);
       push(P2, elem);
