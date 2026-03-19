@@ -1299,3 +1299,31 @@ arraylist.h:17:31: note: expected ‘void *’ but argument is of type ‘int’
    17 | void pushFront(List *L, void *dato);
       |                         ~~~~~~^~~~
 ab03bb0
+Thu Mar 19 08:01:28 PM UTC 2026: 
+ exercises.c | 28 ++++++++++++++++------------
+ 1 file changed, 16 insertions(+), 12 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:90:20: error: expected expression before ‘!=’ token
+   90 |    while (top(P1)) != NULL){
+      |                    ^~
+exercises.c:90:4: error: this ‘while’ clause does not guard... [-Werror=misleading-indentation]
+   90 |    while (top(P1)) != NULL){
+      |    ^~~~~
+exercises.c:90:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘while’
+   90 |    while (top(P1)) != NULL){
+      |                           ^
+exercises.c:90:27: error: expected statement before ‘)’ token
+exercises.c:96:27: error: expected expression before ‘!=’ token
+   96 |    while (top(stack_aux)) != NULL){
+      |                           ^~
+exercises.c:96:4: error: this ‘while’ clause does not guard... [-Werror=misleading-indentation]
+   96 |    while (top(stack_aux)) != NULL){
+      |    ^~~~~
+exercises.c:96:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘while’
+   96 |    while (top(stack_aux)) != NULL){
+      |                                  ^
+exercises.c:96:34: error: expected statement before ‘)’ token
+cc1: all warnings being treated as errors
+b890ba0
