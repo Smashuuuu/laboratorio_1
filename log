@@ -1492,3 +1492,17 @@ Thu Mar 19 11:23:07 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 5aeb623
+Thu Mar 19 11:24:36 PM UTC 2026: 
+ exercises.c | 12 +++++++++---
+ 1 file changed, 9 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:127:14: error: expected identifier or ‘(’ before ‘=’ token
+  127 |     for (int = 0; i < largo; i++){
+      |              ^
+exercises.c:127:19: error: ‘i’ undeclared (first use in this function)
+  127 |     for (int = 0; i < largo; i++){
+      |                   ^
+exercises.c:127:19: note: each undeclared identifier is reported only once for each function it appears in
+95024f0
