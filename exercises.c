@@ -45,7 +45,7 @@ List* crea_lista() {
    List* L = create_list();
 
    for(int i = 1; i < 11;i++){
-      List L = (List)malloc(sizeof(List*));
+      L = (List)malloc(sizeof(List*));
       first(L) = i;
    }
    return L;
