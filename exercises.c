@@ -46,7 +46,7 @@ List* crea_lista() {
 
    for(int i = 1; i < 11;i++){
       L = (List*)malloc(sizeof(List*));
-      first(L) = i;
+      pushFront(L, i);
    }
    return L;
 }
