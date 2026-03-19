@@ -1207,3 +1207,16 @@ exercises.c:49:16: error: lvalue required as left operand of assignment
    49 |       first(L) = i;
       |                ^
 74d6016
+Thu Mar 19 07:48:16 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:48:37: error: invalid application of ‘sizeof’ to incomplete type ‘List’
+   48 |       List* L = (List)malloc(sizeof(List));
+      |                                     ^~~~
+exercises.c:49:16: error: lvalue required as left operand of assignment
+   49 |       first(L) = i;
+      |                ^
+6bd6ca0
