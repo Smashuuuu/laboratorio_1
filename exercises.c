@@ -58,11 +58,13 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
-   int *suma = first(L);
-   
-   do{
-      suma += next(L);
-   } while (next(L) != NULL);
+   int* suma = first(L);
+
+   int* elemento;
+   while (elemento != NULL) {
+      elemento = next(L);
+      suma += elemento;
+   }
    
    return 0;
 }

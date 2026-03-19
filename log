@@ -1424,3 +1424,13 @@ exercises.c:64:12: error: invalid operands to binary + (have ‘int *’ and ‘
       |               |
       |               void *
 0ccd607
+Thu Mar 19 11:04:43 PM UTC 2026: 
+ exercises.c | 8 +++++---
+ 1 file changed, 5 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:66:12: error: invalid operands to binary + (have ‘int *’ and ‘int *’)
+   66 |       suma += elemento;
+      |            ^~
+634048f
