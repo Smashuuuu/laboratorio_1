@@ -1333,3 +1333,13 @@ Thu Mar 19 08:04:03 PM UTC 2026:
  tests:  2|3
 total_score: 30/70
 996d68d
+Thu Mar 19 10:51:47 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:49:20: error: invalid type argument of unary ‘*’ (have ‘int’)
+   49 |       pushFront(L, *i);
+      |                    ^~
+2693799
