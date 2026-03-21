@@ -118,7 +118,7 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   Stack stack = create_stack();
+   Stack stack_parentesis = create_stack();
    
    
    return 0;

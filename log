@@ -1583,3 +1583,18 @@ exercises.c:121:10: error: storage size of ‘stack’ isn’t known
 exercises.c:121:10: error: unused variable ‘stack’ [-Werror=unused-variable]
 cc1: all warnings being treated as errors
 351444b
+Sat Mar 21 11:11:54 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:121:4: error: variable ‘stack_parentesis’ has initializer but incomplete type
+  121 |    Stack stack_parentesis = create_stack();
+      |    ^~~~~
+exercises.c:121:10: error: storage size of ‘stack_parentesis’ isn’t known
+  121 |    Stack stack_parentesis = create_stack();
+      |          ^~~~~~~~~~~~~~~~
+exercises.c:121:10: error: unused variable ‘stack_parentesis’ [-Werror=unused-variable]
+cc1: all warnings being treated as errors
+c2c68a0
