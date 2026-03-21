@@ -1568,3 +1568,18 @@ exercises.c:121:4: error: ‘stack’ undeclared (first use in this function); d
       |    Stack
 exercises.c:121:4: note: each undeclared identifier is reported only once for each function it appears in
 942c121
+Sat Mar 21 11:11:40 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:121:4: error: variable ‘stack’ has initializer but incomplete type
+  121 |    Stack stack = create_stack();
+      |    ^~~~~
+exercises.c:121:10: error: storage size of ‘stack’ isn’t known
+  121 |    Stack stack = create_stack();
+      |          ^~~~~
+exercises.c:121:10: error: unused variable ‘stack’ [-Werror=unused-variable]
+cc1: all warnings being treated as errors
+351444b
