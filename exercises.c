@@ -93,7 +93,7 @@ Puedes usar una pila auxiliar.
 */
 
 void copia_pila(Stack* P1, Stack* P2) {
-   List* stack_aux = create_stack();
+   Stack* stack_aux = create_stack();
    
    void* elem;
    while (top(P1) != NULL){
@@ -118,7 +118,7 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   Stack stack_parentesis = create_stack();
+   Stack* stack_parentesis = create_stack();
    
    
    return 0;
