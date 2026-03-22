@@ -123,9 +123,18 @@ int parentesisBalanceados(char *cadena) {
    char* dato;
    
    for (int i = 0; i < largo; i++){
-      if (cadena[i] == '(') push(stack_parent, &cadena[i]);
-      if (cadena[i] == '{') push(stack_parent, &cadena[i]);
-      if (cadena[i] == '[') push(stack_parent, &cadena[i]);
+      if (cadena[i] == '(') {
+         push(stack_parent, &cadena[i]);
+         continue;
+      }
+      if (cadena[i] == '{') {
+            push(stack_parent, &cadena[i]);
+            continue;
+         }
+      if (cadena[i] == '[') {
+            push(stack_parent, &cadena[i]);
+            continue;
+         }
       
       if (cadena[i] == ')'){
          dato = top(stack_parent);
