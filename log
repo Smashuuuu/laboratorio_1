@@ -1655,3 +1655,20 @@ exercises.c:145:31: error: invalid type argument of unary ‘*’ (have ‘int�
       |                               ^~~~~~~~~~
 cc1: all warnings being treated as errors
 a843a44
+Sun Mar 22 12:21:57 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:128:22: error: comparison between pointer and integer [-Werror]
+  128 |             if (dato != '(') return 0;
+      |                      ^~
+exercises.c:135:22: error: comparison between pointer and integer [-Werror]
+  135 |             if (dato != '{') return 0;
+      |                      ^~
+exercises.c:142:22: error: comparison between pointer and integer [-Werror]
+  142 |             if (dato != '[') return 0;
+      |                      ^~
+cc1: all warnings being treated as errors
+4cb0c90
