@@ -1720,3 +1720,15 @@ Sun Mar 22 05:03:33 PM UTC 2026:
  tests:  9|0
 total_score: 70/70
 ad96c94
+Sun Mar 22 05:13:07 PM UTC 2026: 
+ exercises.c | 5 ++---
+ 1 file changed, 2 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:142:14: error: dereferencing ‘void *’ pointer [-Werror]
+  142 |          if (*top(stack_parent) != '(') return 0;
+      |              ^~~~~~~~~~~~~~~~~~
+exercises.c:142:14: error: void value not ignored as it ought to be
+cc1: all warnings being treated as errors
+7792626
