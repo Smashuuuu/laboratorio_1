@@ -1738,3 +1738,14 @@ Sun Mar 22 05:13:23 PM UTC 2026:
  tests:  9|0
 total_score: 70/70
 74f2931
+Sun Mar 22 05:14:07 PM UTC 2026: 
+ exercises.c | 7 ++-----
+ 1 file changed, 2 insertions(+), 5 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:124:10: error: unused variable ‘dato’ [-Werror=unused-variable]
+  124 |    char* dato;
+      |          ^~~~
+cc1: all warnings being treated as errors
+98e1a7b

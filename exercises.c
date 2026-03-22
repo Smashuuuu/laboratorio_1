@@ -138,20 +138,17 @@ int parentesisBalanceados(char *cadena) {
       }
       
       if (cadena[i] == ')'){
-         //dato = top(stack_parent);
          if (*(char*)top(stack_parent) != '(') return 0;
          else (pop(stack_parent));
       }
       
       if (cadena[i] == '}'){
-         dato = top(stack_parent);
-         if (*dato != '{') return 0;
+         if (*(char*)top(stack_parent) != '{') return 0;
          else (pop(stack_parent));
       }
       
       if (cadena[i] == ']'){
-         dato = top(stack_parent);
-         if (*dato != '[') return 0;
+         if (*(char*)top(stack_parent) != '[') return 0;
          else (pop(stack_parent));
       }
    } 
