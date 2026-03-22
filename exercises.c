@@ -118,8 +118,32 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   Stack* stack_parentesis = create_stack();
+   int largo = strlen(cadena);
+   List* lista_parent = create_list();
    
+   for (int i = 0; i < largo; i++){
+      if (cadena[i] == ')'){
+         char* dato = first(lista_parent);
+         do{
+            if (dato != '(') return 0;
+         } while (next(lista_parent) != NULL);
+      }
+      
+      if (cadena[i] == '}'){
+         char* dato = first(lista_parent);
+         do{
+            if (dato != '{') return 0;
+         } while (next(lista_parent) != NULL);
+      }
+      
+      if (cadena[i] == ']'){
+         char* dato = first(lista_parent);
+         do{
+            if (dato != '[') return 0;
+         } while (next(lista_parent) != NULL);
+      }
+      pushFront(lista_parent, cadena[i]);
+   } 
    
-   return 0;
+   return 1;
 }
