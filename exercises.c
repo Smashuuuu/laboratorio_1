@@ -125,21 +125,21 @@ int parentesisBalanceados(char *cadena) {
       if (cadena[i] == ')'){
          char* dato = first(lista_parent);
          do{
-            if (dato != '(') return 0;
+            if (*dato != '(') return 0;
          } while (next(lista_parent) != NULL);
       }
       
       if (cadena[i] == '}'){
          char* dato = first(lista_parent);
          do{
-            if (dato != '{') return 0;
+            if (*dato != '{') return 0;
          } while (next(lista_parent) != NULL);
       }
       
       if (cadena[i] == ']'){
          char* dato = first(lista_parent);
          do{
-            if (dato != '[') return 0;
+            if (*dato != '[') return 0;
          } while (next(lista_parent) != NULL);
       }
       pushFront(lista_parent, &cadena[i]);
