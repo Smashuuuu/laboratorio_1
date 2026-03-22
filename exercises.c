@@ -142,7 +142,7 @@ int parentesisBalanceados(char *cadena) {
          if (*dato != '[') return 0;
          else (pop(stack_parent));
       }
-      pushFront(lista_parent, &cadena[i]);
+      push(stack_parent, &cadena[i]);
    } 
    
    return 1;

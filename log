@@ -1690,3 +1690,9 @@ exercises.c:145:17: error: ‘lista_parent’ undeclared (first use in this func
       |                 stack_parent
 exercises.c:145:17: note: each undeclared identifier is reported only once for each function it appears in
 9cf2bae
+Sun Mar 22 12:53:03 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  4|1
+total_score: 50/70
+e14ae5c
