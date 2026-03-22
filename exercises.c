@@ -121,7 +121,6 @@ int parentesisBalanceados(char *cadena) {
    int largo = strlen(cadena);
    if (largo % 2 != 0) return 0;
    Stack* stack_parent = create_stack();
-   char* dato;
    
    for (int i = 0; i < largo; i++){
       if (cadena[i] == '(') {
