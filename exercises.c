@@ -119,6 +119,7 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena) {
    int largo = strlen(cadena);
+   if (largo % 2 != 0) return 0;
    Stack* stack_parent = create_stack();
    char* dato;
    
